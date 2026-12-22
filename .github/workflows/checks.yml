@@ -20,3 +20,4 @@ jobs:
       - name: Compile the Bicep templates
         run: |
           az bicep build --file infra/main.bicep --stdout > /dev/null
+      - run: python3 -m unittest discover -s tests

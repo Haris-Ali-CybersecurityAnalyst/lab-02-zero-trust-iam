@@ -1,0 +1,57 @@
+incident,updated_utc,modified_by,owner_set,tags
+5,2026-11-25T09:47:28.9018277Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,
+5,2026-11-25T09:47:31.748429Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,ZeroTrust
+5,2026-11-25T09:47:34.7163932Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,WorkloadIdentity ZeroTrust
+5,2026-11-25T09:47:38.4812845Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,DataAccessViolation WorkloadIdentity ZeroTrust
+6,2026-11-25T09:52:34.8561285Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,
+6,2026-11-25T09:52:37.8077953Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,ZeroTrust
+6,2026-11-25T09:52:40.5474894Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,WorkloadIdentity ZeroTrust
+6,2026-11-25T09:52:43.1282122Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,DataAccessViolation WorkloadIdentity ZeroTrust
+7,2026-11-25T09:57:34.6050747Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,
+7,2026-11-25T09:57:38.4624153Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,ZeroTrust
+7,2026-11-25T09:57:40.9955625Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,WorkloadIdentity ZeroTrust
+7,2026-11-25T09:57:43.617528Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,DataAccessViolation WorkloadIdentity ZeroTrust
+8,2026-11-25T10:02:28.7723373Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,
+8,2026-11-25T10:02:31.3508237Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,ZeroTrust
+8,2026-11-25T10:02:33.9129354Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,WorkloadIdentity ZeroTrust
+8,2026-11-25T10:02:36.4789368Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,DataAccessViolation WorkloadIdentity ZeroTrust
+9,2026-11-25T10:07:32.1142953Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,
+9,2026-11-25T10:07:36.2568417Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,ZeroTrust
+9,2026-11-25T10:07:39.1765893Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,WorkloadIdentity ZeroTrust
+9,2026-11-25T10:07:42.6546545Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,DataAccessViolation WorkloadIdentity ZeroTrust
+10,2026-11-25T10:12:23.1019611Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,
+10,2026-11-25T10:12:27.2462108Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,ZeroTrust
+10,2026-11-25T10:12:29.7256025Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,WorkloadIdentity ZeroTrust
+10,2026-11-25T10:12:32.5094625Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,DataAccessViolation WorkloadIdentity ZeroTrust
+11,2026-11-25T10:17:42.2826399Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,
+11,2026-11-25T10:17:44.8600638Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,ZeroTrust
+11,2026-11-25T10:17:48.3134325Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,WorkloadIdentity ZeroTrust
+11,2026-11-25T10:17:51.0697518Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,DataAccessViolation WorkloadIdentity ZeroTrust
+12,2026-11-25T10:22:31.9147557Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,
+12,2026-11-25T10:22:34.5630505Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,ZeroTrust
+12,2026-11-25T10:22:38.0668226Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,WorkloadIdentity ZeroTrust
+12,2026-11-25T10:22:40.9016838Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,DataAccessViolation WorkloadIdentity ZeroTrust
+13,2026-11-25T10:27:37.6401677Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,
+13,2026-11-25T10:27:40.6771158Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,ZeroTrust
+13,2026-11-25T10:27:43.2604087Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,WorkloadIdentity ZeroTrust
+13,2026-11-25T10:27:46.9732914Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,DataAccessViolation WorkloadIdentity ZeroTrust
+14,2026-11-25T10:32:40.5349602Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,
+14,2026-11-25T10:32:43.3621003Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,ZeroTrust
+14,2026-11-25T10:32:46.2168103Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,WorkloadIdentity ZeroTrust
+14,2026-11-25T10:32:48.6751296Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,DataAccessViolation WorkloadIdentity ZeroTrust
+15,2026-11-25T10:37:28.2436397Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,
+15,2026-11-25T10:37:30.8400084Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,ZeroTrust
+15,2026-11-25T10:37:33.3251988Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,WorkloadIdentity ZeroTrust
+15,2026-11-25T10:37:36.1338458Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,DataAccessViolation WorkloadIdentity ZeroTrust
+16,2026-11-25T10:42:29.898575Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,
+16,2026-11-25T10:42:42.7236479Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,ZeroTrust
+16,2026-11-25T10:42:45.2770216Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,WorkloadIdentity ZeroTrust
+16,2026-11-25T10:42:48.1213842Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,DataAccessViolation WorkloadIdentity ZeroTrust
+17,2026-11-25T10:47:37.5507626Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,
+17,2026-11-25T10:47:40.6349358Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,ZeroTrust
+17,2026-11-25T10:47:43.1730788Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,WorkloadIdentity ZeroTrust
+17,2026-11-25T10:47:46.3024235Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,DataAccessViolation WorkloadIdentity ZeroTrust
+18,2026-11-25T10:52:31.1690338Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,
+18,2026-11-25T10:52:33.713307Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,ZeroTrust
+18,2026-11-25T10:52:37.2929451Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,WorkloadIdentity ZeroTrust
+18,2026-11-25T10:52:40.0364615Z,Automation rule - SOAR-ZeroTrust-DataAccess-Triage,yes,DataAccessViolation WorkloadIdentity ZeroTrust

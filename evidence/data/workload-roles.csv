@@ -1,0 +1,3 @@
+role,principal_type,scope
+Storage Blob Data Reader,ServicePrincipal,Microsoft.Storage/storageAccounts/sec1795502051/blobServices/default/containers/ai-documents
+Key Vault Secrets User,ServicePrincipal,Microsoft.KeyVault/vaults/kv-security-1795502051/secrets/ai-service-secret

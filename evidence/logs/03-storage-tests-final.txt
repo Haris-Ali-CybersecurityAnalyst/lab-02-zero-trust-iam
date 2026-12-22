@@ -1,0 +1,41 @@
+Enable succeeded: 
+[stdout]
+=======================================================
+ENTERPRISE ZERO TRUST SECURITY ASSESSMENT
+2026-11-25T09:47:32.315161+00:00
+=======================================================
+Managed Identity Authentication: SUCCESS
+Password required: NO
+Storage account key required: NO
+
+TEST 1: Read authorized AI document
+HTTP Status: 200
+Azure Error: None
+Request ID: LAB2-5c7861b7-5865-4815-b25b-deb4ca081fe0
+Result: PASS
+
+TEST 2: Unauthorized document creation
+HTTP Status: 403
+Azure Error: AuthorizationPermissionMismatch
+Request ID: LAB2-35ef4066-cb2e-4d2c-83a2-6febb3091655
+Result: PASS
+
+TEST 3: Read restricted finance document
+HTTP Status: 403
+Azure Error: AuthorizationPermissionMismatch
+Request ID: LAB2-72d86dd1-a0e0-4419-807f-8c928b28a543
+Result: PASS
+
+TEST 4: Anonymous document access
+HTTP Status: 401
+Azure Error: NoAuthenticationInformation
+Request ID: LAB2-7b90729d-b8ad-4d27-a120-5cf610233829
+Result: PASS
+
+=======================================================
+TOTAL TESTS: 4
+PASSED: 4
+FAILED: 0
+=======================================================
+
+[stderr]

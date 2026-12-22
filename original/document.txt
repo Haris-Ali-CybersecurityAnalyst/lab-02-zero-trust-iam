@@ -1,0 +1,8 @@
+CLASSIFICATION: INTERNAL
+
+Enterprise AI Knowledge Base
+
+Employees must use MFA.
+All administrative actions must be logged.
+Confidential data must not be publicly accessible.
+AI applications must follow least-privilege access.

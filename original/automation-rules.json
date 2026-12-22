@@ -1,0 +1,123 @@
+[
+  {
+    "properties": {
+      "actions": [
+        {
+          "actionConfiguration": {
+            "classification": null,
+            "classificationComment": null,
+            "classificationReason": null,
+            "labels": null,
+            "owner": {
+              "assignedTo": "SOC Analyst",
+              "email": "analyst@example.com",
+              "objectId": "00000000-0000-0000-0000-000000000001",
+              "userPrincipalName": "analyst@example.com"
+            },
+            "severity": null,
+            "status": null
+          },
+          "actionType": "ModifyProperties",
+          "order": 1
+        },
+        {
+          "actionConfiguration": {
+            "classification": null,
+            "classificationComment": null,
+            "classificationReason": null,
+            "labels": [
+              {
+                "labelName": "ZeroTrust",
+                "labelType": "User"
+              }
+            ],
+            "owner": null,
+            "severity": null,
+            "status": null
+          },
+          "actionType": "ModifyProperties",
+          "order": 2
+        },
+        {
+          "actionConfiguration": {
+            "classification": null,
+            "classificationComment": null,
+            "classificationReason": null,
+            "labels": [
+              {
+                "labelName": "WorkloadIdentity",
+                "labelType": "User"
+              }
+            ],
+            "owner": null,
+            "severity": null,
+            "status": null
+          },
+          "actionType": "ModifyProperties",
+          "order": 3
+        },
+        {
+          "actionConfiguration": {
+            "classification": null,
+            "classificationComment": null,
+            "classificationReason": null,
+            "labels": [
+              {
+                "labelName": "DataAccessViolation",
+                "labelType": "User"
+              }
+            ],
+            "owner": null,
+            "severity": null,
+            "status": null
+          },
+          "actionType": "ModifyProperties",
+          "order": 4
+        }
+      ],
+      "createdBy": {
+        "email": null,
+        "name": "SOC Analyst",
+        "objectId": "00000000-0000-0000-0000-000000000001",
+        "userPrincipalName": "analyst@example.com"
+      },
+      "createdTimeUtc": "2026-11-25T09:47:05Z",
+      "displayName": "SOAR-ZeroTrust-DataAccess-Triage",
+      "lastModifiedBy": {
+        "email": null,
+        "name": "SOC Analyst",
+        "objectId": "00000000-0000-0000-0000-000000000001",
+        "userPrincipalName": "analyst@example.com"
+      },
+      "lastModifiedTimeUtc": "2026-11-25T09:47:05Z",
+      "order": 3,
+      "triggeringLogic": {
+        "conditions": [
+          {
+            "conditionProperties": {
+              "operator": "Contains",
+              "propertyName": "IncidentRelatedAnalyticRuleIds",
+              "propertyValues": [
+                "/subscriptions/00000000-0000-0000-0000-000000000002/resourceGroups/rg-advanced-security-lab/providers/Microsoft.OperationalInsights/workspaces/law-security-1795502051/providers/Microsoft.SecurityInsights/alertRules/00000000-0000-0000-0000-000000000055"
+              ]
+            },
+            "conditionType": "Property"
+          },
+          {
+            "conditionProperties": {
+              "operator": "Contains",
+              "propertyName": "IncidentTitle",
+              "propertyValues": [
+                "Azure Zero Trust - Workload Permission Violation"
+              ]
+            },
+            "conditionType": "Property"
+          }
+        ],
+        "isEnabled": true,
+        "triggersOn": "Incidents",
+        "triggersWhen": "Created"
+      }
+    }
+  }
+]

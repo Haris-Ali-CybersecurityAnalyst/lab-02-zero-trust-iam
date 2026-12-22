@@ -1,0 +1,15 @@
+incident,title,severity,status,classification,alerts,first_activity_utc,created_utc,tags
+5,Azure Zero Trust - Workload Permission Violation,Medium,New,,1,2026-11-25T08:59:41Z,2026-11-25T09:47:20.5333333Z,DataAccessViolation WorkloadIdentity ZeroTrust
+6,Azure Zero Trust - Workload Permission Violation,Medium,New,,1,2026-11-25T08:59:41Z,2026-11-25T09:52:28.57Z,DataAccessViolation WorkloadIdentity ZeroTrust
+7,Azure Zero Trust - Workload Permission Violation,Medium,New,,1,2026-11-25T09:47:32Z,2026-11-25T09:57:24.4766667Z,DataAccessViolation WorkloadIdentity ZeroTrust
+8,Azure Zero Trust - Workload Permission Violation,Medium,New,,1,2026-11-25T09:47:32Z,2026-11-25T10:02:21.02Z,DataAccessViolation WorkloadIdentity ZeroTrust
+9,Azure Zero Trust - Workload Permission Violation,Medium,New,,1,2026-11-25T09:47:32Z,2026-11-25T10:07:25.3933333Z,DataAccessViolation WorkloadIdentity ZeroTrust
+10,Azure Zero Trust - Workload Permission Violation,Medium,New,,1,2026-11-25T09:47:32Z,2026-11-25T10:12:16.5766667Z,DataAccessViolation WorkloadIdentity ZeroTrust
+11,Azure Zero Trust - Workload Permission Violation,Medium,New,,1,2026-11-25T09:47:32Z,2026-11-25T10:17:32.5466667Z,DataAccessViolation WorkloadIdentity ZeroTrust
+12,Azure Zero Trust - Workload Permission Violation,Medium,New,,1,2026-11-25T09:47:32Z,2026-11-25T10:22:21.15Z,DataAccessViolation WorkloadIdentity ZeroTrust
+13,Azure Zero Trust - Workload Permission Violation,Medium,New,,1,2026-11-25T09:47:32Z,2026-11-25T10:27:28.6066667Z,DataAccessViolation WorkloadIdentity ZeroTrust
+14,Azure Zero Trust - Workload Permission Violation,Medium,New,,1,2026-11-25T09:47:32Z,2026-11-25T10:32:30.9733333Z,DataAccessViolation WorkloadIdentity ZeroTrust
+15,Azure Zero Trust - Workload Permission Violation,Medium,New,,1,2026-11-25T09:47:32Z,2026-11-25T10:37:19.7033333Z,DataAccessViolation WorkloadIdentity ZeroTrust
+16,Azure Zero Trust - Workload Permission Violation,Medium,New,,1,2026-11-25T09:47:32Z,2026-11-25T10:42:22.38Z,DataAccessViolation WorkloadIdentity ZeroTrust
+17,Azure Zero Trust - Workload Permission Violation,Medium,New,,1,2026-11-25T09:47:32Z,2026-11-25T10:47:28.3233333Z,DataAccessViolation WorkloadIdentity ZeroTrust
+18,Azure Zero Trust - Workload Permission Violation,Medium,New,,1,2026-11-25T09:47:32Z,2026-11-25T10:52:24.2233333Z,DataAccessViolation WorkloadIdentity ZeroTrust

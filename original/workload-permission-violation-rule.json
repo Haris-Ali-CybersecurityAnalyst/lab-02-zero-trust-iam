@@ -1,0 +1,37 @@
+{
+  "kind": "Scheduled",
+  "properties": {
+    "alertRuleTemplateName": null,
+    "description": "Detects authenticated workloads attempting unauthorized Azure Blob Storage operations",
+    "displayName": "Azure Zero Trust - Workload Permission Violation",
+    "enabled": true,
+    "eventGroupingSettings": {
+      "aggregationKind": "SingleAlert"
+    },
+    "incidentConfiguration": {
+      "createIncident": true,
+      "groupingConfiguration": {
+        "enabled": false,
+        "groupByAlertDetails": [],
+        "groupByCustomDetails": [],
+        "groupByEntities": [],
+        "lookbackDuration": "PT5H",
+        "matchingMethod": "AllEntities",
+        "reopenClosedIncident": false
+      }
+    },
+    "lastModifiedUtc": "2026-11-25T09:47:04.089949Z",
+    "query": "StorageBlobLogs\r\n| where TimeGenerated > ago(1h)\r\n| where AccountName =~ \"sec1795502051\"\r\n| where AuthenticationType =~ \"OAuth\"\r\n| where StatusCode == \"403\"\r\n| where StatusText =~ \"AuthorizationPermissionMismatch\"\r\n| where isnotempty(RequesterObjectId)\r\n| summarize\r\n    TimeGenerated = max(TimeGenerated),\r\n    FirstSeen = min(TimeGenerated),\r\n    DeniedAttempts = count(),\r\n    Operations = make_set(OperationName),\r\n    TargetResources = make_set(Uri),\r\n    RequestIDs = make_set(ClientRequestId)\r\n    by RequesterObjectId\r\n| where DeniedAttempts >= 2",
+    "queryFrequency": "PT5M",
+    "queryPeriod": "PT1H",
+    "severity": "Medium",
+    "suppressionDuration": "PT5H",
+    "suppressionEnabled": false,
+    "tactics": [
+      "Collection"
+    ],
+    "techniques": [],
+    "triggerOperator": "GreaterThan",
+    "triggerThreshold": 0
+  }
+}

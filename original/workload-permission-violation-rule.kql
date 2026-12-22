@@ -1,0 +1,16 @@
+StorageBlobLogs
+| where TimeGenerated > ago(1h)
+| where AccountName =~ "sec1795502051"
+| where AuthenticationType =~ "OAuth"
+| where StatusCode == "403"
+| where StatusText =~ "AuthorizationPermissionMismatch"
+| where isnotempty(RequesterObjectId)
+| summarize
+    TimeGenerated = max(TimeGenerated),
+    FirstSeen = min(TimeGenerated),
+    DeniedAttempts = count(),
+    Operations = make_set(OperationName),
+    TargetResources = make_set(Uri),
+    RequestIDs = make_set(ClientRequestId)
+    by RequesterObjectId
+| where DeniedAttempts >= 2
