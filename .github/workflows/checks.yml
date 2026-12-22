@@ -1,0 +1,22 @@
+name: checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - name: Lint the shell script
+        run: shellcheck tests/access_test.sh
+      - name: Compile the Bicep templates
+        run: |
+          az bicep build --file infra/main.bicep --stdout > /dev/null

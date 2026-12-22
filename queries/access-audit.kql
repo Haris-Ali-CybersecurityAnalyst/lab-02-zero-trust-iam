@@ -1,0 +1,22 @@
+// Allowed and denied data-plane requests to Blob Storage and Key Vault.
+let window = 24h;
+union
+(
+    StorageBlobLogs
+    | where TimeGenerated > ago(window)
+    | project TimeGenerated, Service = "Blob", Operation = OperationName,
+              Status = toint(StatusCode), Detail = StatusText,
+              Principal = RequesterObjectId, AuthType = AuthenticationType,
+              SourceIp = CallerIpAddress, Target = ObjectKey
+),
+(
+    AzureDiagnostics
+    | where TimeGenerated > ago(window)
+    | where ResourceProvider == "MICROSOFT.KEYVAULT" and Category == "AuditEvent"
+    | project TimeGenerated, Service = "Key Vault", Operation = OperationName,
+              Status = toint(httpStatusCode_d), Detail = ResultSignature,
+              Principal = identity_claim_oid_g, AuthType = "Entra ID",
+              SourceIp = CallerIPAddress, Target = id_s
+)
+| extend Outcome = case(Status in (401, 403), "Denied", Status < 400, "Allowed", "Error")
+| order by TimeGenerated desc
